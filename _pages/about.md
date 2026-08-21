@@ -75,5 +75,6 @@ Awarded publications
 * SequoIA cluster [chair](https://cluster-sequoia.univ-rennes.fr/fr/ai-audits-offensive-information-gain-portee-par-erwan-le-merrer), from 2025
 * CIFRE w. Sopra Steria, from 2025
 * ANR [PACMAM](https://github.com/erwanlemerrer/PACMAM), from 2024
+* ANR POLARISATION ANR-26-CE38-5911-04, soon to be started
 
 
