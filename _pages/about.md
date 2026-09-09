@@ -15,7 +15,7 @@ redirect_from:
 <br />
 
 I am a researcher at Inria, Brittany, France ([ARTISHAU team](https://team.inria.fr/artishau/)). 
-I am a member of the scientific council of the [Société Informatique de France](https://www.societe-informatique-de-france.fr/) (after begin its president for 3y), and I am the president of an association promoting free software for mail/hosting in Brittany.
+I am a member of the scientific council of the [Société Informatique de France](https://www.societe-informatique-de-france.fr/), and I am the president of an association promoting free software for mail/hosting in Brittany.
 
 My current research is about **auditing** and **evaluating** [black-box algorithms, models and AIs](https://hal.inria.fr/hal-03940259v1/document) when they are placed in decision-making contexts. In other words, I am interested in auditability, that is: **what can or cannot be audited and how**, when the auditor does not have access to the AI internals. 
 
@@ -25,6 +25,7 @@ My current research is about **auditing** and **evaluating** [black-box algorith
 * **CACM opinion** "Fade to grey: from black-box to AI-antagonistic audits", 22 July 2026. [CACM](https://dl.acm.org/doi/full/10.1145/3780103). (Please note that it *dates back to nov'24* when it was submitted there...)
 * Part of a new ANR project POLARISATION with SHS colleagues
 * **New available positions for the [sequoIA chair FANG](https://cluster-sequoia.univ-rennes.fr/fr/ai-audits-offensive-information-gain-portee-par-erwan-le-merrer)**: 1 postdoc: "bridging audits and AI security" + 1 PhD: "Manipulation to defend deployed AI models", contact me directly.
+* ECML 2026 paper "[Leveraging Imperfect Sources to Detect Fairwashing in Black-Box Auditing](https://arxiv.org/abs/2305.13883)".
 * ICML 2026 papers "[Token-Efficient Change Detection in LLM APIs](https://arxiv.org/abs/2602.11083)" & "[FLIPS: Instance-Fingerprinting for LLMs via Pseudo-random Sequences](https://openreview.net/forum?id=5Jd7TObzee)".
 * ICLR'26 paper "[Log probability tracking of LLM APIs](https://arxiv.org/pdf/2512.03816)".
 * Applied Network Science 2026 article "[LLMs prompted for graphs: hallucinations and generative capabilities](https://arxiv.org/abs/2409.00159)".
