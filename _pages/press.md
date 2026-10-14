@@ -5,6 +5,7 @@ permalink: /press
 author_profile: true
 ---
 
+* Lettre ouverte [An Open Letter on AI and Cybersecurity from the Scientific Community](https://ai-security-letter.org/), October 2026.
 * Interview (French) "Percer l’opacité des algorithmes en boîte noire" for [Emergences](https://project.inria.fr/emergences/percer-lopacite-des-algorithmes-en-boite-noire/), March 2026.
 * Interview (French) for Le Télégramme, about our research on YouTube ([ref1](https://www.letelegramme.fr/france/les-exigences-ont-augmente-vingt-ans-apres-la-creation-de-youtube-la-plateforme-a-beaucoup-change-6758580.php)
 [ref2](https://www.letelegramme.fr/france/youtube-symbole-de-ces-algorithmes-qui-nous-gouvernent-6758682.php) [ref3](https://www.letelegramme.fr/france/lun-des-meilleurs-coups-de-google-comment-youtube-est-devenu-une-machine-a-cash-6758659.php)), february 2025.
