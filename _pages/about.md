@@ -21,7 +21,8 @@ My current research is about **auditing** and **evaluating** [black-box algorith
 
 ### News
 
-* [ERX](https://erx-ai.github.io/) exposed at Le Cube Garges ["D’autres voix. langage · code · traduction. Écouter le vivant, dialoguer avec les machines"](https://www.lecubegarges.fr/programme/dautres-voix-%C2%B7-langage-%C2%B7-code-%C2%B7-traduction/). 
+* [ERX](https://erx-ai.github.io/) exposed at Le Cube Garges ["D’autres voix. langage · code · traduction. Écouter le vivant, dialoguer avec les machines"](https://www.lecubegarges.fr/programme/dautres-voix-%C2%B7-langage-%C2%B7-code-%C2%B7-traduction/).
+* Signed "An Open Letter on AI and Cybersecurity from the Scientific Community"  [https://ai-security-letter.org/](https://ai-security-letter.org/).
 * **CACM opinion** "Fade to grey: from black-box to AI-antagonistic audits", 22 July 2026. [CACM](https://dl.acm.org/doi/full/10.1145/3780103). (Please note that it *dates back to nov'24* when it was submitted there...)
 * Part of a new ANR project POLARISATION with SHS colleagues
 * **New available positions for the [sequoIA chair FANG](https://cluster-sequoia.univ-rennes.fr/fr/ai-audits-offensive-information-gain-portee-par-erwan-le-merrer)**: 1 postdoc: "bridging audits and AI security" + 1 PhD: "Manipulation to defend deployed AI models", contact me directly.
