@@ -21,6 +21,7 @@ My current research is about **auditing** and **evaluating** [black-box algorith
 
 ### News
 
+* Si les IAs pouvaient voter, pour qui voteraient-elles ? [Un site pour sensibiliser aux biais des IAs](https://elections.audits.eu.org/).
 * [ERX](https://erx-ai.github.io/) exposed at Le Cube Garges ["D’autres voix. langage · code · traduction. Écouter le vivant, dialoguer avec les machines"](https://www.lecubegarges.fr/programme/dautres-voix-%C2%B7-langage-%C2%B7-code-%C2%B7-traduction/).
 * Signed "An Open Letter on AI and Cybersecurity from the Scientific Community"  [https://ai-security-letter.org/](https://ai-security-letter.org/).
 * **CACM opinion** "Fade to grey: from black-box to AI-antagonistic audits", 22 July 2026. [CACM](https://dl.acm.org/doi/full/10.1145/3780103). (Please note that it *dates back to nov'24* when it was submitted there...)
@@ -41,6 +42,7 @@ Schemes](https://ojs.aaai.org/index.php/AAAI/article/view/33848/36003)".
 * French ANR project starting, on "passive or active monitoring and auditing of models" (4 years duration). [bit.ly/PACMAM](https://bit.ly/PACMAM)
 
 ### Last PCs
+* ICLR'26
 * ECML/PKDD'26: European Conference on Machine Learning and Data Mining
 * AAAI'26: 40th Annual AAAI Conference on Artificial Intelligence
 * ECAI'25: 28TH European conference on artificial intelligence
@@ -58,7 +60,7 @@ Schemes](https://ojs.aaai.org/index.php/AAAI/article/view/33848/36003)".
 * **Adversarial Frontier Stitching for Remote Neural Network Watermarking**, *Erwan Le Merrer, Patrick Perez, Gilles Trédan*. In Neural Comput & Applic 32, 9233–9244, 2020. [PDF](https://hal.science/hal-02264449/file/main-nca.pdf)
 * **Second order centrality: Distributed assessment of nodes criticity in complex networks**, *AM Kermarrec, E Le Merrer, B Sericola, G Trédan*. Computer Communications 34 (5), 619-628, 2011. [PDF](https://homepages.laas.fr/gtredan/pdf/SOC_COMCOM2010.pdf) & [code in NetworkX](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.second_order_centrality.html)
 
-Awarded publications
+### Awarded publications
 * **Robust Fingerprinting of Graphs with FinG**, *with Odysseas Drosis, Jade Garcia Bourrée, Anne-Marie Kermarrec, and Othmane Safsafi*. SRDS 2025 **best paper award**.
 * **Distributed deep learning on edge-devices: feasibility via adaptive compression**, *with Corentin Hardy and Bruno Sericola*. IEEE NCA 2017 **best paper award**.
 * **Archiving Cold Data in Warehouses with Clustered Network Coding**, *with André, Kermarrec, Le Scouarnec, Straub and van Kempen*. Eurosys 2014. Awarded magazine prize “La recherche 2015”, in France.
