@@ -22,6 +22,7 @@ My current research is about **auditing** and **evaluating** [black-box algorith
 ### News
 
 * Si les IAs pouvaient voter, pour qui voteraient-elles ? [Un site pour sensibiliser aux biais des IAs](https://elections.audits.eu.org/).
+* Heureux d'avoir participé à matinée ["Lutte contre la manipulation de l’information : solutions immédiates et défis à relever"](https://www.inria.fr/fr/evenement-colloque-inria-lutte-manipulation-information-cybersecurite-numerique-17122026) pour parler de notre plateforme d'audit des LLMs lagad.
 * [ERX](https://erx-ai.github.io/) exposed at Le Cube Garges ["D’autres voix. langage · code · traduction. Écouter le vivant, dialoguer avec les machines"](https://www.lecubegarges.fr/programme/dautres-voix-%C2%B7-langage-%C2%B7-code-%C2%B7-traduction/).
 * Signed "An Open Letter on AI and Cybersecurity from the Scientific Community"  [https://ai-security-letter.org/](https://ai-security-letter.org/).
 * **CACM opinion** "Fade to grey: from black-box to AI-antagonistic audits", 22 July 2026. [CACM](https://dl.acm.org/doi/full/10.1145/3780103). (Please note that it *dates back to nov'24* when it was submitted there...)
