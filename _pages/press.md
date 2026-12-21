@@ -5,6 +5,7 @@ permalink: /press
 author_profile: true
 ---
 
+* Participation à matinée "Lutte contre la manipulation de l’information : solutions immédiates et défis à relever" pour parler de notre plateforme d'audit des LLMs lagad. Décembre 2026, Euronews [Article](https://fr.euronews.com/2026/12/18/la-france-particulierement-vulnerable-comment-lutter-contre-la-manipulation-de-linformatio) / [Video](https://fr.euronews.com/video/2026/12/18/la-france-particulierement-vulnerable-comment-lutter-contre-la-manipulation-de-linformatio)
 * Lettre ouverte [An Open Letter on AI and Cybersecurity from the Scientific Community](https://ai-security-letter.org/), October 2026.
 * Interview (French) "Percer l’opacité des algorithmes en boîte noire" for [Emergences](https://project.inria.fr/emergences/percer-lopacite-des-algorithmes-en-boite-noire/), March 2026.
 * Interview (French) for Le Télégramme, about our research on YouTube ([ref1](https://www.letelegramme.fr/france/les-exigences-ont-augmente-vingt-ans-apres-la-creation-de-youtube-la-plateforme-a-beaucoup-change-6758580.php)
