@@ -21,6 +21,7 @@ My current research is about **auditing** and **evaluating** [black-box algorith
 
 ### News
 
+* Check our **change detection** live library [trackllm.net](https://www.trackllm.net/) which surveys 1,500 live models ! 
 * Si les IAs pouvaient voter, pour qui voteraient-elles ? [Un site pour sensibiliser aux biais des IAs](https://elections.audits.eu.org/).
 * Intervention à matinée ["Lutte contre la manipulation de l’information : solutions immédiates et défis à relever"](https://www.inria.fr/fr/evenement-colloque-inria-lutte-manipulation-information-cybersecurite-numerique-17122026) pour parler de notre plateforme d'audit des LLMs lagad.
 * [ERX](https://erx-ai.github.io/) exposed at Le Cube Garges ["D’autres voix. langage · code · traduction. Écouter le vivant, dialoguer avec les machines"](https://www.lecubegarges.fr/programme/dautres-voix-%C2%B7-langage-%C2%B7-code-%C2%B7-traduction/) / [BAM](https://www.facebook.com/reel/2106401043573880).
