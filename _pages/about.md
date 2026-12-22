@@ -19,6 +19,9 @@ I am a member of the scientific council of the [Société Informatique de France
 
 My current research is about **auditing** and **evaluating** [black-box algorithms, models and AIs](https://hal.inria.fr/hal-03940259v1/document) when they are placed in decision-making contexts. In other words, I am interested in auditability, that is: **what can or cannot be audited and how**, when the auditor does not have access to the AI internals. 
 
+### Headline
+* **Available position for the [sequoIA chair FANG](https://cluster-sequoia.univ-rennes.fr/fr/ai-audits-offensive-information-gain-portee-par-erwan-le-merrer)**: 1 postdoc: "bridging audits and AI security", contact me directly.
+
 ### News
 
 * Check our **change detection** live library [trackllm.net](https://www.trackllm.net/) which surveys 1,500 live models ! 
@@ -28,7 +31,6 @@ My current research is about **auditing** and **evaluating** [black-box algorith
 * Signed "An Open Letter on AI and Cybersecurity from the Scientific Community"  [https://ai-security-letter.org/](https://ai-security-letter.org/).
 * **CACM opinion** "Fade to grey: from black-box to AI-antagonistic audits", 22 July 2026. [CACM](https://dl.acm.org/doi/full/10.1145/3780103). (Please note that it *dates back to nov'24* when it was submitted there...)
 * Part of a new ANR project POLARISATION with SHS colleagues
-* **New available positions for the [sequoIA chair FANG](https://cluster-sequoia.univ-rennes.fr/fr/ai-audits-offensive-information-gain-portee-par-erwan-le-merrer)**: 1 postdoc: "bridging audits and AI security" + 1 PhD: "Manipulation to defend deployed AI models", contact me directly.
 * ECML 2026 paper "[Leveraging Imperfect Sources to Detect Fairwashing in Black-Box Auditing](https://arxiv.org/abs/2305.13883)".
 * ICML 2026 papers "[Token-Efficient Change Detection in LLM APIs](https://arxiv.org/abs/2602.11083)" & "[FLIPS: Instance-Fingerprinting for LLMs via Pseudo-random Sequences](https://openreview.net/forum?id=5Jd7TObzee)".
 * ICLR'26 paper "[Log probability tracking of LLM APIs](https://arxiv.org/pdf/2512.03816)".
