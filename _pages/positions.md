@@ -1,3 +1,10 @@
+---                                                                                                                                                                                      
+layout: archive                                                                                                                                                                          
+title: "Positions"                                                                                                                                                                       
+permalink: /positions/                                                                                                                                                                   
+author_profile: true                                                                                                                                                                     
+---  
+
 # Open positions
 
 ## 1. Postdoc: From AI audits to AI security, an information gain hierarchy
