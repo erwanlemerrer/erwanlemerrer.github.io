@@ -17,7 +17,8 @@ author_profile: true
 | **Funding** | SequoIA cluster, [chair FANG](https://cluster-sequoia.univ-rennes.fr/fr/ai-audits-offensive-information-gain-portee-par-erwan-le-merrer) |
 | **Contact** | Erwan Le Merrer, [erwan.le-merrer@inria.fr](mailto:erwan.le-merrer@inria.fr) |
 | **Posted** | December 2026 |
-| **PDF** | [FANG_postdoc-dec26.pdf](FANG_postdoc-dec26.pdf) |
+| **PDF** | [FANG_postdoc-dec26.pdf](https://github.com/erwanlemerrer/erwanlemerrer.github.io/blob/d987c893ffc8f9a23e3c4a3ac1041052d6140eba/files/FANG_postdoc-dec26.pdf) |
+
 
 ### Introduction
 
