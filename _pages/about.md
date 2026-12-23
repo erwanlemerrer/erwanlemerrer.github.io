@@ -14,10 +14,10 @@ redirect_from:
 <br />
 <br />
 
+My current research is **auditing** and **evaluating** [black-box algorithms, models and AIs](https://hal.inria.fr/hal-03940259v1/document) when they are placed in decision-making contexts. In other words, I am interested in auditability, that is: **what can or cannot be audited and how**, when the auditor does not have access to the AI internals. 
+
 I am a researcher at Inria, Brittany, France ([ARTISHAU team](https://team.inria.fr/artishau/)), and own a "Habilitation à diriger des Recherches". 
 I am a member of the scientific council of the [Société Informatique de France](https://www.societe-informatique-de-france.fr/), and I am the president of an association promoting free software for mail/hosting in Brittany. I spent 9 years in the industry (Technicolor), from 2009. I currently hold a [sequoIA chair](https://cluster-sequoia.univ-rennes.fr/fr/ai-audits-offensive-information-gain-portee-par-erwan-le-merrer).
-
-My current research is about **auditing** and **evaluating** [black-box algorithms, models and AIs](https://hal.inria.fr/hal-03940259v1/document) when they are placed in decision-making contexts. In other words, I am interested in auditability, that is: **what can or cannot be audited and how**, when the auditor does not have access to the AI internals. 
 
 ### Headline
 * **Available position for the [sequoIA chair FANG](https://cluster-sequoia.univ-rennes.fr/fr/ai-audits-offensive-information-gain-portee-par-erwan-le-merrer)**: 1 postdoc: ["bridging audits and AI security"](https://erwanlemerrer.github.io/positions/), contact me directly.
